@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation - Lesson 11</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <form novalidate>
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required />
+      <br /><br />
+      <span id="nameError"></span>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message"></textarea>
+      <br /><br />
+      <span id="messageError"></span>
+
+      <label for="phone">Phone number:</label>
+      <input type="tel" id="phone" name="phone" />
+      <br /><br />
+      <span id="phoneError"></span>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required />
+      <br /><br />
+      <span id="emailError"></span>
+
+      <input type="submit" value="Submit" />
+    </form>
+    <script src="script.js"></script>
+  </body>
+</html>
