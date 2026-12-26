@@ -14,15 +14,6 @@ class App extends Component {
     };
   }
 
-  componentDidMount() {
-    document.title = "Голосування за кращий смайл";
-  }
-  componentDidUpdate(prevProps, prevState) {
-    if (prevState.votes !== this.state.votes) {
-      console.log("Кількість голосів оновилася:", this.state.votes);
-    }
-  }
-
   smileVotes(index) {
     const newVotes = [...this.state.votes];
 
