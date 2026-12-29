@@ -1,0 +1,72 @@
+.app {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.app h1 {
+  color: #385640;
+  margin-bottom: 35px;
+}
+
+.smile-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.smile-card {
+  width: 120px;
+  padding: 18px 10px;
+  background: #ffffff;
+  border: 1px solid #d8e2d5;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.smile-card:hover {
+  background: #e8f0e6;
+}
+
+.smile-card h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.smile-card p {
+  color: #607565;
+  font-size: 14px;
+  margin: 0;
+}
+
+.vote-button {
+  padding: 11px 24px;
+  background: #55775b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.vote-button:hover {
+  background: #3f6146;
+}
+
+.results {
+  margin-top: 30px;
+  padding: 20px;
+  background: #e8f0e6;
+  border-radius: 10px;
+}
+
+.results h2 {
+  color: #385640;
+}
+
+.results p {
+  color: #526b57;
+}
